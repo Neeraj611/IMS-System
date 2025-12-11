@@ -1,20 +1,11 @@
-backend/node_modules/
-.env# Node modules (frontend + backend)
-frontend/node_modules/
+# Node modules
 backend/node_modules/
 node_modules/
 
-# Environment variables
+# Environment files
 *.env
 *.env.local
-frontend/.env
 backend/.env
-
-# Build outputs
-frontend/dist/
-frontend/build/
-backend/dist/
-backend/build/
 
 # Logs
 *.log
@@ -22,13 +13,11 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# OS/Editor files
+# OS and editor files
 .DS_Store
 Thumbs.db
-
-# Runtime data
-.pnpm-debug.log
-package-lock.json.backup
-
-# VS Code settings (optional)
 .vscode/
+
+# Build/output (only if backend generates dist/build)
+backend/dist/
+backend/build/
